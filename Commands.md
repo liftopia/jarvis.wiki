@@ -1,5 +1,3 @@
-# Commands
-
 ```
 jarvis I'm deploying <repo>/<pr#>
 ```
